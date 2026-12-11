@@ -1,3 +1,4 @@
 # SPDX-License-Identifier: GPL-2.0-only
 /dma-buf/udmabuf
+/nvme/apple_direct_read
 /s390x/uvdevice/test_uvdevice
